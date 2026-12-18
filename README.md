@@ -1,15 +1,22 @@
-Author: Leonie Röntgen
-Contact: leonie.rontgen@nbi.ku.dk
-Date: Dec, 2026
+# TIPMIP-ESM assessment for TIPMIP-ICE SHEETS
 
-This is code used to generate the Figures and perform the analysis for 
-Röntgen et al. "Assessment of TIPMIP-ESM Multi-Model Ensembles as Forcing for Standalone Ice Sheet Models in TIPMIP-ICE SHEETS"
+This repository contains the analysis and plotting scripts
+used for the manuscript:
 
-Scripts have been run on the DKRZ cluster for heavier computations and on a local machine starting from transfered timeseries.
+"Assessment of TIPMIP-ESM multi-model ensembles as forcing
+for standalone ice-sheet models in TIPMIP-ICE SHEETS"
 
-Functions needed across all plots are saved in "ESM_decition_utils.py"
+The scripts are used to analyse polar climate responses
+in the TIPMIP-ESM simulations and to assess the suitability
+of ESM subsets as forcing datasets for TIPMIP-ICE SHEETS.
 
-.joblib files will be created from timeseries data, if the data is available too.
+## Contents
+- creating_figures_local/: scripts for
+  Figures 2, 5-8, 9-10, 11, 12 of the manuscript
+- working_on_DKRZ/: preprocessing scripts for the ESM data
+  and scripts for Figures 3-4, A1-A12
+
+
 
 
 
