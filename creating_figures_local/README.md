@@ -1,7 +1,3 @@
-Author: Leonie Röntgen
-Contact: leonie.rontgen@nbi.ku.dk
-Date: Dec, 2026
-
 This directory contains all Figures that have been created after timeseries have been calculated on DKRZ and 
 transfered to my local machine.
 
@@ -13,3 +9,11 @@ Figure 9-10: METRIC_DECISIONS_ESMs.ipynb
 Figure 11: METRIC_DECISIONS_ESMs.ipynb
 Figure 12: METRIC_DECISIONS_ESMs.ipynb
 
+
+Functions needed across all plots are saved in "ESM_decition_utils.py"'
+
+.joblib files will be created from timeseries data, if the data is available too.
+
+Author: Leonie Röntgen
+Contact: leonie.rontgen@nbi.ku.dk
+Date: Dec, 2026
